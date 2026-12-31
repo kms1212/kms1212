@@ -10,9 +10,9 @@ I test ideas by building them. An experimental system has to work with the layer
 
 ### [Bedrock](https://bedrock-proj.github.io/)
 
-A 64-bit ISA and systems-software specification with variable-length encoding, restartable repeated instructions, and an optional scalable-vector extension. The project includes an LP64 C ABI, an executable Sail model, an LLVM toolchain, an emulator, and a DOOM port.
+A 64-bit ISA and systems-software specification with variable-length encoding, restartable repeated instructions, and an optional scalable-vector extension. The ISA is defined as an executable Sail model, and the tables of the reference manual, the LLVM instruction tables, and a SystemVerilog decoder are generated from it. The project also includes an ELF ABI, an LP64 C ABI, an LLVM toolchain, an emulator that runs the model, and a DOOM port.
 
-[site](https://bedrock-proj.github.io/) · [reference](https://bedrock-proj.github.io/spec/) · [spec](https://github.com/bedrock-proj/spec) · [llvm-project](https://github.com/bedrock-proj/llvm-project) · [doomgeneric](https://github.com/bedrock-proj/doomgeneric)
+[site](https://bedrock-proj.github.io/) · [reference](https://bedrock-proj.github.io/spec/) · [spec](https://github.com/bedrock-proj/spec) · [llvm-project](https://github.com/bedrock-proj/llvm-project/tree/bedrock) · [sail](https://github.com/bedrock-proj/sail/tree/bedrock-platform-memory)
 
 ## On hold
 
@@ -26,7 +26,7 @@ An experimental operating system built around Strata, a kernel exploring the Amb
 
 Extensible Homebrew Computer, a homebrew computer with custom hardware, firmware, and EMOS, the operating system that later became foliOS.
 
-[hardware-design](https://github.com/ehbc-project/hardware-design) · [ehbc-firmware](https://github.com/ehbc-project/ehbc-firmware) · [emos](https://github.com/ehbc-project/emos)
+[ehbc-proto1-board](https://github.com/ehbc-project/ehbc-proto1-board) · [ehbc-firmware](https://github.com/ehbc-project/ehbc-firmware) · [emos](https://github.com/ehbc-project/emos)
 
 ## Technical experience
 
